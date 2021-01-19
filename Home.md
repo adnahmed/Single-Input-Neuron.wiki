@@ -8,6 +8,8 @@ If we relate this simple model to the biological neuron shown below, the weight 
 
 ![Single Biological Neuron](https://cs.stanford.edu/people/eroberts/courses/soco/projects/neural-networks/Neuron/images/bioneuron.jpg)
 
+The bias is much like a weight, except that it has a constant input of 1. However, if you do not want to have a bias in a particular neuron, it can be omitted. Note that *w* and *b* are both adjustable scalar parameters of the neuron. Typically the transfer function is chosen by the designer and then the parameters *w* and *b* will be adjusted by some [learning rule](https://en.wikipedia.org/wiki/Learning_rule#:~:text=An%20artificial%20neural%20network's,applied%20repeatedly%20over%20the%20network.) so that the neuron input/output relationship meets some specific goal.
+
 **Sources**
 
 [Neural Network Design](https://hagan.okstate.edu/NNDesign.pdf)
